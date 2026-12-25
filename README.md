@@ -1,10 +1,10 @@
-# Neptune PvP Pack
+# Neptune Abyss PvP
 
-**[Download](https://github.com/xAftermann/neptune-pvp-pack/releases/latest)** | **[Discord](https://discord.gg/6dAdB9UCun)** | **[Neptune Shader](https://github.com/xAftermann/neptune-shader)**
+**[Download](https://github.com/xAftermann/neptune-abyss-pvp/releases/latest)** | **[Discord](https://discord.gg/6dAdB9UCun)** | **[Neptune Shader](https://github.com/xAftermann/neptune-shader)**
 
 ![End crystals](pictures/crystal.jpg)
 
-**Neptune PvP Pack** is a 32x resource pack for PvP with a deep space look: navy, sapphire, cyan and a little nebula purple.
+**Neptune Abyss PvP** is a 32x resource pack for PvP with a deep space look: navy, sapphire, cyan and a little nebula purple.
 
 ### Features
 
@@ -21,10 +21,10 @@
 
 | File | Minecraft |
 |---|---|
-| Neptune-PvP-1.8.9 | 1.8.9 |
-| Neptune-PvP-1.9-1.12.2 | 1.9 to 1.12.2 |
-| Neptune-PvP-1.13-1.20.1 | 1.13 to 1.20.1 |
-| Neptune-PvP-1.20.2-26.4 | 1.20.2 to 26.4 |
+| Neptune-Abyss-PvP-1.8.9 | 1.8.9 |
+| Neptune-Abyss-PvP-1.9-1.12.2 | 1.9 to 1.12.2 |
+| Neptune-Abyss-PvP-1.13-1.20.1 | 1.13 to 1.20.1 |
+| Neptune-Abyss-PvP-1.20.2-26.4 | 1.20.2 to 26.4 |
 
 ### Install
 
@@ -40,7 +40,7 @@
 ### Links
 
 - Discord, for questions, bugs and ideas: https://discord.gg/6dAdB9UCun
-- Downloads: https://github.com/xAftermann/neptune-pvp-pack/releases
+- Downloads: https://github.com/xAftermann/neptune-abyss-pvp/releases
 - Neptune Shader, our water shader: https://github.com/xAftermann/neptune-shader
 
 woldan wno91x xafterman xaeonn. Copyright 2026. All rights reserved. Not an official Minecraft product, not approved by or associated with Mojang or Microsoft.
