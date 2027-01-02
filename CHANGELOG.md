@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.2.0
+
+New
+
+- Five sizes: 8x, 16x, 32x, 64x and 128x, each for all versions
+- About 1000 new textures. Blocks: doors, trapdoors, furnaces, pistons, rails, copper, prismarine, sculk, amethyst, flowers, saplings, crops, corals, pumpkins, candles, shulker boxes, glazed terracotta and more
+- Items: boats, signs, doors, dyes, bundles, music discs, maps, books, horse armor, smithing templates, banner patterns, seeds and more
+- Dark cracks while mining that are easy to see
+- Compass and clock with a clear needle
+- The carved pumpkin no longer covers the view
+
+Changed
+
+- The 32x pack now has real 32x blocks. Before, blocks were 16x and only items and menus were 32x
+
 ## 1.1.0
 
 New

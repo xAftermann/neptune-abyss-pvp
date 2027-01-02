@@ -1,4 +1,4 @@
-**Neptune Abyss PvP** is a 32x resource pack for PvP with a deep space look: navy, sapphire, cyan and a little nebula purple.
+**Neptune Abyss PvP** is a resource pack for PvP in five sizes, 8x, 16x, 32x, 64x and 128x, with a deep space look: navy, sapphire, cyan and a little nebula purple.
 
 ### Features
 
@@ -9,18 +9,33 @@
 - Own tools, spears, crossbow, trident, elytra, foods, ingots, crystals and pearls
 - A separate armor design for every material, and a small totem in the hand
 - Own End, Nether and overworld blocks, beds, chests, water and lava
+- Own doors, furnaces, copper, prismarine, flowers, crops, corals, rails and cracks while mining
+- Own boats, doors, dyes, bundles, discs, maps, horse armor and smithing templates, a compass and a clock that are easy to read
+- A carved pumpkin on your head leaves the view open
 - Small smoke and particles
 - Sky, light and connected glass with OptiFine
 
 ### Which file do I need?
 
-| File | Minecraft |
+First the size, then your Minecraft version: `Neptune-Abyss-PvP-SIZE-VERSION.zip`
+
+| Size | For whom |
 |---|---|
-| Neptune-Abyss-PvP-1.8.9 | 1.8.9 |
-| Neptune-Abyss-PvP-1.9-1.12.2 | 1.9 to 1.12.2 |
-| Neptune-Abyss-PvP-1.13-1.13.2 | 1.13 to 1.13.2 |
-| Neptune-Abyss-PvP-1.14-1.20.1 | 1.14 to 1.20.1 |
-| Neptune-Abyss-PvP-1.20.2-26.4 | 1.20.2 to 26.4 |
+| 8x | Very simple, the smallest files and the least memory |
+| 16x | The classic Minecraft look |
+| 32x | The best start for most players |
+| 64x | Smooth edges, for a good graphics card |
+| 128x | The smoothest one, needs the most memory |
+
+| Ending | Minecraft |
+|---|---|
+| 1.8.9 | 1.8 to 1.8.9 |
+| 1.9-1.12.2 | 1.9 to 1.12.2 |
+| 1.13-1.13.2 | 1.13 to 1.13.2 |
+| 1.14-1.20.1 | 1.14 to 1.20.1 |
+| 1.20.2-26.4 | 1.20.2 to 26.4.1 |
+
+All five sizes come from the same drawing. Menus, mobs and particles stop at 64x, also in the 128x pack.
 
 ### Install
 
@@ -29,7 +44,7 @@
 
 ### Good to know
 
-- Played on 1.8.9, 1.14.4, 1.16.5, 1.19.2, 1.20.1, 1.21.4, 1.21.11 and 26.3. 1.9 and 1.13 were only opened with the pack up to the main menu. The other versions are checked by a tool but not played yet.
+- Played on 1.8.9, 1.14.4, 1.16.5, 1.19.2, 1.20.1, 1.21.4, 1.21.11, 26.3 and 26.4.1, each with one or more of the sizes. 1.9 and 1.13 were only opened with the pack up to the main menu. The other versions are checked by a tool but not played yet.
 - 1.9 to 1.10.2 and 1.14 to 1.19.4 show the pack as made for a newer version. It works, press Yes.
 - The sky, light and glass for OptiFine, and the sky and light through Nuit, Nuit Interop and Polytone on Fabric, are not tested in the game yet. Please tell us how they look.
 
